@@ -123,3 +123,4 @@ It scales the timing functions the target uses, so the process appears to run fa
 Cheat Engine is an open-source project distributed by the Cheat Engine project. Windows is a trademark of Microsoft Corporation. Game and software names mentioned belong to their respective owners, and use of Cheat Engine may conflict with the terms of service of the software being examined.
 
 <!-- m:a2a04df38c -->
+
